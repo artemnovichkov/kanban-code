@@ -8,7 +8,7 @@ name: iOS
 
 on:
   push:
-    branches: [hinge-action-test]
+    branches: [hinge-action-test-2]
   workflow_dispatch:
     inputs:
       build:
@@ -59,7 +59,7 @@ jobs:
       # Creates and boots an iPhone Duo on the newest iOS runtime that runs it,
       # puts hinge on PATH and exports the simulator as HINGE_DEVICE.
       - name: iPhone Duo simulator
-        uses: artemnovichkov/hinge@0b268005e3ab3c47462788b774c58c6a7817a94f # v0.4.0
+        uses: artemnovichkov/hinge@4703289fa158aaf178db01771fa9a05e841abb31
 
       - name: Fold on request
         # simctl and XCTest cannot fold the Duo; hinge posts the HID event of
