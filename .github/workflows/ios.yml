@@ -8,14 +8,7 @@ name: iOS
 
 on:
   push:
-    branches: [main]
-    paths:
-      - "Apps/iOS/**"
-      - "Sources/KanbanCodeRemoteKit/**"
-      - "Sources/KanbanCodeRemoteDemo/**"
-      - "LocalPackages/SwiftTerm/**"
-      - "Package.swift"
-      - ".github/workflows/ios.yml"
+    branches: [hinge-action-test]
   workflow_dispatch:
     inputs:
       build:
